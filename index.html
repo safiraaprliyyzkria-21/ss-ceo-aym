@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CEO AYAM | Official Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #151515;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #e8ad46;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e8ad46;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+    linear-gradient(90deg, #101010 35%, rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1562967914-608f82629710?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 75px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #e8ad46;
+}
+
+.hero p {
+    color: #ddd;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e8ad46;
+    color: #111;
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #e8ad46;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #bbb;
+    line-height: 1.9;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.stat {
+    background: #202020;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stat h3 {
+    color: #e8ad46;
+    font-size: 30px;
+}
+
+.stat p {
+    font-size: 13px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #202020;
+    padding: 35px 25px;
+    border-radius: 12px;
+    border-bottom: 3px solid #e8ad46;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #292929;
+}
+
+.card h3 {
+    color: #e8ad46;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.vision {
+    background: #191919;
+    text-align: center;
+}
+
+.vision p {
+    max-width: 750px;
+    margin: auto;
+    color: #bbb;
+    line-height: 2;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+footer {
+    padding: 25px;
+    background: #080808;
+    text-align: center;
+    color: #888;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .about,
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CEO AYAM.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Profil</a>
+        <a href="#business">Bisnis</a>
+        <a href="#vision">Visi</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>BUILDING THE FUTURE OF <span>CHICKEN BUSINESS.</span></h1>
+
+        <p>
+            Memimpin inovasi, membangun kualitas,
+            dan menciptakan masa depan industri ayam
+            melalui strategi bisnis yang profesional
+            dan berkelanjutan.
+        </p>
+
+        <a href="#about" class="btn">JELAJAHI PROFIL</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="about">
+        <div>
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900"
+                 alt="Bisnis dan industri pangan">
+        </div>
+
+        <div>
+            <h2>ABOUT THE <span style="color:#e8ad46">CEO</span></h2>
+
+            <p>
+                Saya adalah seorang pemimpin bisnis yang
+                memiliki visi untuk mengembangkan industri
+                ayam menjadi bisnis modern, kompetitif,
+                dan memiliki standar kualitas tinggi.
+
+                <br><br>
+
+                Dengan mengutamakan inovasi, integritas,
+                dan strategi kepemimpinan, saya berkomitmen
+                membangun perusahaan yang memberikan
+                nilai positif bagi masyarakat.
+            </p>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <h3>01</h3>
+            <p>Leadership</p>
+        </div>
+        <div class="stat">
+            <h3>02</h3>
+            <p>Innovation</p>
+        </div>
+        <div class="stat">
+            <h3>03</h3>
+            <p>Excellence</p>
+        </div>
+    </div>
+</section>
+
+<!-- BUSINESS -->
+<section id="business">
+    <h2 class="section-title">OUR <span>BUSINESS</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Peternakan Ayam</h3>
+            <p>
+                Mengembangkan peternakan ayam dengan
+                manajemen modern dan berorientasi
+                pada kualitas.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Distribusi Ayam</h3>
+            <p>
+                Mengembangkan jaringan distribusi
+                produk ayam yang efisien dan terpercaya.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Kuliner Ayam</h3>
+            <p>
+                Membangun inovasi produk kuliner ayam
+                dengan cita rasa dan kualitas terbaik.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- VISION -->
+<section class="vision" id="vision">
+    <h2 class="section-title">VISION & <span>MISSION</span></h2>
+
+    <p>
+        <strong style="color:#e8ad46">VISION</strong><br>
+        Menjadi pemimpin industri ayam yang inovatif,
+        berkualitas, dan berdaya saing tinggi.
+
+        <br><br>
+
+        <strong style="color:#e8ad46">MISSION</strong><br>
+        Mengutamakan kualitas produk, meningkatkan
+        profesionalisme, menciptakan inovasi,
+        dan membangun bisnis yang berkelanjutan.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="section-title">LET'S <span>CONNECT</span></h2>
+
+    <p>
+        Mari membangun peluang dan kerja sama
+        untuk masa depan bisnis ayam.
+    </p>
+
+    <a href="https://wa.me/6281234567890"
+       class="btn" target="_blank">
+       CONTACT CEO
+    </a>
+</section>
+
+<footer>
+    © 2026 CEO AYAM. All Rights Reserved.
+    <br><br>
+    Leadership • Innovation • Excellence
+</footer>
+
+</body>
+</html>
